@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.jorgefuentes.dev/" target="_blank">
+  <a href="https://jorgefuentes.dev" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
@@ -13,13 +13,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.jorgefuentes.dev/">
+  <a href="https://jorgefuentes.dev">
     <img src="https://img.shields.io/badge/Portfolio-jorgefuentes.dev-3fb950?style=flat-square&labelColor=12171f" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/jorge-fuentes-aguilar-700838443/">
+  <a href="https://www.linkedin.com/in/jorge-fuentes-aguilar/">
     <img src="https://img.shields.io/badge/LinkedIn-Jorge%20Fuentes-0A66C2?style=flat-square&labelColor=12171f" alt="LinkedIn" />
   </a>
-  <a href="https://www.jorgefuentes.dev/">
+  <a href="https://jorgefuentes.dev/#contacto">
     <img src="https://img.shields.io/badge/Contact-Get%20in%20touch-12171f?style=flat-square&labelColor=3fb950" alt="Contact" />
   </a>
 </p>
@@ -35,7 +35,7 @@ Higher Vocational Degree student in **Multiplatform Application Development (DAM
   "name": "Jorge Fuentes Aguilar",
   "role": "DAM Student · Web & Multiplatform Developer",
   "focus": ["Clean Code", "MVC / Modular Architecture", "SQL Databases"],
-  "portfolio": "https://www.jorgefuentes.dev",
+  "portfolio": "https://jorgefuentes.dev",
   "building_next": "DataGame (DAM Capstone Project)"
 }
 ```
@@ -46,7 +46,7 @@ Higher Vocational Degree student in **Multiplatform Application Development (DAM
 
 | # | Project | Description | Stack | Links |
 | :-: | :--- | :--- | :--- | :--- |
-| **01** | **Personal Portfolio** | Personal dev/terminal-inspired web app built with **Angular 21+** modular architecture, **Dark/Light** mode, **i18n (ES/EN)**, AJAX contact form, and Vitest unit tests. | `Angular 21` `TypeScript` `CSS3` `Vitest` `Vercel` | [Live](https://www.jorgefuentes.dev/) · [Code](https://github.com/jorgefuentess9/portfolio) |
+| **01** | **Personal Portfolio** | Personal dev/terminal-inspired web app built with **Angular 21+** modular architecture, **Dark/Light** mode, **i18n (ES/EN)**, AJAX contact form, and Vitest unit tests. | `Angular 21` `TypeScript` `CSS3` `Vitest` `Vercel` | [Live](https://jorgefuentes.dev) · [Code](https://github.com/jorgefuentess9/portfolio) |
 | **02** | **E-Commerce & Stock Manager** | Desktop application for full retail inventory, customer, and order management following a clean **MVC + DAO** architecture with JDBC relational persistence. | `Java 21` `Swing` `Maven` `MariaDB` `JDBC` | [Code](https://github.com/jorgefuentess9/ecommerce-java-db) |
 | **03** | **ViDuke Club** | Responsive themed video rental web platform inspired by Java's Duke, featuring genre filtering, CSS Grid/Flexbox layouts, and client-side interactivity. | `HTML5` `CSS3` `JavaScript` | [Code](https://github.com/jorgefuentess9/viduke-club) |
 
@@ -74,5 +74,5 @@ Higher Vocational Degree student in **Multiplatform Application Development (DAM
 ---
 
 <p align="center">
-  <sub><code>&gt;_</code> Built with simplicity and clean code · <a href="https://www.jorgefuentes.dev/">jorgefuentes.dev</a></sub>
+  <sub><code>&gt;_</code> Built with simplicity and clean code · <a href="https://jorgefuentes.dev">jorgefuentes.dev</a></sub>
 </p>
