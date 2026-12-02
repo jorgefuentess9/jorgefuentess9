@@ -32,7 +32,6 @@
   <!-- Command prompt line -->
   <text x="40" y="71" class="mono" font-size="13">
     <tspan fill="#1a7f37">&gt;_</tspan>
-    <tspan fill="#656d76"> whoami</tspan>
   </text>
 
   <!-- Name -->
